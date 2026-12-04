@@ -1,0 +1,4 @@
+[global]
+# paragraphs are one line each, so no hard wrap limit
+disable = ["MD013", "MD057"]
+exclude = ["LICENSE.md"]
