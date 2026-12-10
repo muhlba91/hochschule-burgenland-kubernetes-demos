@@ -66,27 +66,27 @@ checksum = "sha256:f9159afca8952e25e7fd4f9b74b07cb402b11a6c38c5366f930cfd2ef27f5
 url = "https://get.helm.sh/helm-v4.3.3-darwin-arm64.tar.gz"
 
 [[tools.k0sctl]]
-version = "0.34.0"
+version = "0.35.0"
 backend = "aqua:k0sproject/k0sctl"
-specifiers = ["0.34.0"]
+specifiers = ["0.35.0"]
 
 [tools.k0sctl."platforms.linux-arm64"]
-checksum = "sha256:485b977ac406e040a5db4e314d142a3a5db382a8af5085fe4d39404f7ab9c585"
+checksum = "sha256:9b2a4613a68b19d2a5ebc608f8e43f3abbe9c7372d84e0e2041e492ab08742fd"
 checksum_source = "mise-versions"
-url = "https://github.com/k0sproject/k0sctl/releases/download/v0.34.0/k0sctl-linux-arm64"
-url_api = "https://api.github.com/repos/k0sproject/k0sctl/releases/assets/800189639"
+url = "https://github.com/k0sproject/k0sctl/releases/download/v0.35.0/k0sctl-linux-arm64"
+url_api = "https://api.github.com/repos/k0sproject/k0sctl/releases/assets/854264815"
 
 [tools.k0sctl."platforms.linux-x64"]
-checksum = "sha256:49439684e52a601924136ae8aa4aff81330c1976de8fe21d8a9a687fd68058ba"
+checksum = "sha256:ae004109ef3e6af43ab15a88d755d593951101849fee018a64b6401c647561ff"
 checksum_source = "mise-versions"
-url = "https://github.com/k0sproject/k0sctl/releases/download/v0.34.0/k0sctl-linux-amd64"
-url_api = "https://api.github.com/repos/k0sproject/k0sctl/releases/assets/800189629"
+url = "https://github.com/k0sproject/k0sctl/releases/download/v0.35.0/k0sctl-linux-amd64"
+url_api = "https://api.github.com/repos/k0sproject/k0sctl/releases/assets/854264818"
 
 [tools.k0sctl."platforms.macos-arm64"]
-checksum = "sha256:e4d4b60b3ddcdccedf318244065c5c1ad5c935e5c4a1b0016e4ac720b0418f41"
+checksum = "sha256:6a1d813a861d362af04a66db1579deb36061bde3c9212f2190cfdd12b7e89104"
 checksum_source = "mise-versions"
-url = "https://github.com/k0sproject/k0sctl/releases/download/v0.34.0/k0sctl-darwin-arm64"
-url_api = "https://api.github.com/repos/k0sproject/k0sctl/releases/assets/800189631"
+url = "https://github.com/k0sproject/k0sctl/releases/download/v0.35.0/k0sctl-darwin-arm64"
+url_api = "https://api.github.com/repos/k0sproject/k0sctl/releases/assets/854264817"
 
 [[tools.kubeconform]]
 version = "0.8.0"
