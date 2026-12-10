@@ -6,7 +6,7 @@ lockfile_platforms = ["macos-arm64", "linux-x64", "linux-arm64"]
 
 [tools]
 actionlint = "1.7.12"
-argocd = "3.6.4"
+argocd = "3.6.6"
 helm = "4.3.3"
 k0sctl = "0.34.0"
 kubeconform = "0.8.0"
