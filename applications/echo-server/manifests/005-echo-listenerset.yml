@@ -6,6 +6,8 @@ metadata:
   namespace: echo
   annotations:
     cert-manager.io/cluster-issuer: cluster-issuer-muehlbachler-xyz
+    cert-manager.io/private-key-algorithm: ECDSA
+    cert-manager.io/private-key-size: "384"
     external-dns.kubernetes.io/provider: public
 spec:
   parentRef:
